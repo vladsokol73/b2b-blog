@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+
+**/node_modules/
+**/dist/
+**/.vite/
+
+**/vendor/
+**/.phpunit.cache/
+**/storage/logs/
+
+**/.env
+**/.env.local
+**/.env.*.local
+
+db_data/
+
